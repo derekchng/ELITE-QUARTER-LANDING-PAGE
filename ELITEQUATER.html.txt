@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Quarters</title>
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo and Company Name -->
+            <div class="flex items-center space-x-2">
+                <!-- Placeholder for logo image -->
+                <img src="https://placehold.co/40x40/56b5b5/ffffff?text=EQ" alt="Elite Quarters Logo" class="rounded-lg">
+                <span class="text-xl font-bold text-gray-800">Elite Quarters</span>
+            </div>
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-600 hover:text-teal-600 transition duration-300">About Us</a>
+                <a href="#why-choose" class="text-gray-600 hover:text-teal-600 transition duration-300">Why Choose Us</a>
+                <a href="#facilities" class="text-gray-600 hover:text-teal-600 transition duration-300">Facilities</a>
+                <a href="#contact" class="text-gray-600 hover:text-teal-600 transition duration-300">Contact Us</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-teal-500">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-teal-700 text-white py-16 sm:py-24 text-center rounded-b-3xl">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-4">
+                    Elite Quarters @ Nilai
+                </h1>
+                <p class="text-lg sm:text-xl lg:text-2xl font-light mb-8">
+                    ONE ROOF, ALL SERVICES
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="#contact" class="bg-white text-teal-700 hover:bg-gray-200 transition duration-300 font-medium py-3 px-8 rounded-full shadow-lg">
+                        Inquire Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 sm:py-20">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-teal-800 mb-6">About Us</h2>
+                        <p class="text-gray-600 mb-4">
+                            LG Solution Sdn Bhd, a subsidiary of HLGS Sdn Bhd, is a trusted name in managing hostel accommodations for foreign workers. With over three decades of experience, we provide end-to-end workforce solutions with a strong foundation in compliance and reliability.
+                        </p>
+                        <p class="text-gray-600">
+                            Our legacy, which began in 1979 as Heng Leong General Supplier, has grown into a leading provider of compliant, safe, and professional worker housing.
+                        </p>
+                        <ul class="mt-8 space-y-3 text-gray-700 font-medium">
+                            <li class="flex items-center space-x-3">
+                                <span class="text-teal-500">?</span>
+                                <span>30+ Years of Experience</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <span class="text-teal-500">?</span>
+                                <span>Own Transport & Hostel Facilities</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <span class="text-teal-500">?</span>
+                                <span>Trusted by Many Clients</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <span class="text-teal-500">?</span>
+                                <span>Compliant with Laws & Safety Standards</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Placeholder image for the about section -->
+                    <div class="rounded-xl overflow-hidden shadow-xl">
+                        <img src="https://placehold.co/600x400/ececec/6b7280?text=About+Image" alt="About Elite Quarters" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-choose" class="py-16 sm:py-20 bg-teal-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-800 mb-10">Why Choose Us?</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Benefit Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition-shadow duration-300">
+                        <div class="bg-teal-100 p-4 rounded-full inline-flex mb-4">
+                            <svg class="w-8 h-8 text-teal-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Professional Management</h3>
+                        <p class="text-gray-600">Our dedicated team ensures a well-maintained and organized living environment.</p>
+                    </div>
+                    <!-- Benefit Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition-shadow duration-300">
+                        <div class="bg-teal-100 p-4 rounded-full inline-flex mb-4">
+                            <svg class="w-8 h-8 text-teal-600" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 110-6 3 3 0 010 6z"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">24/7 On-Site Support</h3>
+                        <p class="text-gray-600">We provide round-the-clock support for all resident needs and emergencies.</p>
+                    </div>
+                    <!-- Benefit Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition-shadow duration-300">
+                        <div class="bg-teal-100 p-4 rounded-full inline-flex mb-4">
+                            <svg class="w-8 h-8 text-teal-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2.025l-2-.025V7a3 3 0 10-6 0v2H5zm3 2a2 2 0 10-4 0v6a2 2 0 002 2h4a2 2 0 002-2v-6z" clip-rule="evenodd"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Safety & Compliance</h3>
+                        <p class="text-gray-600">Our facilities meet all legal, safety, and welfare standards for your peace of mind.</p>
+                    </div>
+                    <!-- Benefit Card 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition-shadow duration-300">
+                        <div class="bg-teal-100 p-4 rounded-full inline-flex mb-4">
+                            <svg class="w-8 h-8 text-teal-600" fill="currentColor" viewBox="0 0 20 20"><path d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Comprehensive Amenities</h3>
+                        <p class="text-gray-600">Access to a wide range of facilities for comfort, convenience, and leisure.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities Section -->
+        <section id="facilities" class="py-16 sm:py-20">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-teal-800 mb-10">Our Facilities</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8">
+                    <!-- Facility Card 1 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 text-center">
+                        <img src="https://placehold.co/300x200/56b5b5/ffffff?text=Clinic" alt="Clinic" class="w-full h-auto rounded-lg mb-4">
+                        <h3 class="text-lg font-medium text-gray-800">Clinic</h3>
+                    </div>
+                    <!-- Facility Card 2 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 text-center">
+                        <img src="https://placehold.co/300x200/56b5b5/ffffff?text=Canteen" alt="Canteen" class="w-full h-auto rounded-lg mb-4">
+                        <h3 class="text-lg font-medium text-gray-800">Canteen</h3>
+                    </div>
+                    <!-- Facility Card 3 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 text-center">
+                        <img src="https://placehold.co/300x200/56b5b5/ffffff?text=Mini+Market" alt="Mini Market" class="w-full h-auto rounded-lg mb-4">
+                        <h3 class="text-lg font-medium text-gray-800">Mini Market</h3>
+                    </div>
+                    <!-- Facility Card 4 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 text-center">
+                        <img src="https://placehold.co/300x200/56b5b5/ffffff?text=Laundry" alt="Laundry" class="w-full h-auto rounded-lg mb-4">
+                        <h3 class="text-lg font-medium text-gray-800">Laundry</h3>
+                    </div>
+                    <!-- Facility Card 5 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 text-center">
+                        <img src="https://placehold.co/300x200/56b5b5/ffffff?text=Prayer+Room" alt="Prayer Room" class="w-full h-auto rounded-lg mb-4">
+                        <h3 class="text-lg font-medium text-gray-800">Surau (Prayer Room)</h3>
+                    </div>
+                    <!-- Facility Card 6 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 text-center">
+                        <img src="https://placehold.co/300x200/56b5b5/ffffff?text=Entertainment+Room" alt="Entertainment Room" class="w-full h-auto rounded-lg mb-4">
+                        <h3 class="text-lg font-medium text-gray-800">Entertainment Room</h3>
+                    </div>
+                    <!-- Facility Card 7 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 text-center">
+                        <img src="https://placehold.co/300x200/56b5b5/ffffff?text=Sport+Area" alt="Sport Area" class="w-full h-auto rounded-lg mb-4">
+                        <h3 class="text-lg font-medium text-gray-800">Sport Area</h3>
+                    </div>
+                    <!-- Facility Card 8 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 text-center">
+                        <img src="https://placehold.co/300x200/56b5b5/ffffff?text=24/7+Security" alt="24/7 Security" class="w-full h-auto rounded-lg mb-4">
+                        <h3 class="text-lg font-medium text-gray-800">24/7 Security</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coming Soon Section -->
+        <section class="py-16 sm:py-20 bg-teal-50 text-center">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-teal-800 mb-4">Coming Soon</h2>
+                <p class="text-gray-600 text-lg mb-6">Anticipating a new project to better serve our clients.</p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                     <!-- Placeholder image for the coming soon project -->
+                     <img src="https://placehold.co/400x250/56b5b5/ffffff?text=CLQ+@+RIMBAYU+2028" alt="CLQ @ RIMBAYU 2028" class="rounded-xl shadow-lg w-full sm:w-1/2 lg:w-1/3">
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Us Section -->
+        <section id="contact" class="py-16 sm:py-20">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white p-8 sm:p-12 rounded-2xl shadow-xl flex flex-col md:flex-row gap-8 items-center">
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl sm:text-4xl font-bold text-teal-800 mb-6">Contact Us</h2>
+                        <p class="text-gray-600 mb-4">
+                            We are ready to assist you. Get in touch with our professional team to learn more about our services and how we can meet your accommodation needs.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <svg class="w-6 h-6 text-teal-600" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                                <a href="mailto:info@hlgs.com.my" class="text-gray-700 hover:text-teal-600">info@hlgs.com.my</a>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <svg class="w-6 h-6 text-teal-600" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 2.835a1 1 0 01-.54 1.06l-1.548.774a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.06-.54l2.835.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.163 18 3 13.837 3 8V6a1 1 0 011-1h2z"></path></svg>
+                                <a href="tel:+03-3323-5568" class="text-gray-700 hover:text-teal-600">+03-3323 5568</a>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <svg class="w-6 h-6 text-teal-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                <p class="text-gray-700">No. 60, Lorong Sentosa 4A, Bayu Tinggi, 41200 Klang, Selangor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Placeholder map image or a simple form placeholder -->
+                    <div class="md:w-1/2 w-full">
+                        <img src="https://placehold.co/600x400/ececec/6b7280?text=Map+Location" alt="Map Location" class="rounded-xl shadow-md w-full">
+                    </div>
+                </div>
+
+                <!-- New AI-Powered Inquiry Assistant Section -->
+                <div class="bg-teal-700 text-white p-8 sm:p-12 rounded-2xl shadow-xl mt-12">
+                    <h3 class="text-2xl sm:text-3xl font-bold mb-4 text-center">? AI-Powered Inquiry Assistant</h3>
+                    <p class="text-center mb-6 text-lg font-light">
+                        Let us help you draft a professional inquiry message. Just describe your needs below.
+                    </p>
+                    <div class="flex flex-col md:flex-row gap-6">
+                        <div class="w-full md:w-1/2">
+                            <label for="inquiry-input" class="block text-sm font-medium mb-2">Describe your inquiry:</label>
+                            <textarea id="inquiry-input" rows="6" class="w-full rounded-lg text-gray-800 p-4 focus:outline-none focus:ring-2 focus:ring-teal-300 transition-shadow duration-300 resize-none" placeholder="e.g., I need accommodation for 100 male workers for a manufacturing company. They will require transportation to and from the factory."></textarea>
+                            <button id="generate-btn" class="mt-4 w-full bg-white text-teal-700 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-gray-200 transition duration-300">
+                                Generate Draft ?
+                            </button>
+                            <div id="loading-spinner" class="mt-4 hidden text-center">
+                                <div class="animate-spin inline-block w-8 h-8 border-4 border-white border-t-transparent rounded-full"></div>
+                                <p class="mt-2 text-sm">Generating draft...</p>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2">
+                            <label for="draft-output" class="block text-sm font-medium mb-2">Generated Draft:</label>
+                            <textarea id="draft-output" rows="6" class="w-full rounded-lg text-gray-800 p-4 bg-gray-200 cursor-not-allowed resize-none" readonly placeholder="Your professional message will appear here."></textarea>
+                            <button id="copy-btn" class="mt-4 w-full bg-white text-teal-700 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-gray-200 transition duration-300 hidden">
+                                Copy to Clipboard
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-8 mt-12 rounded-t-3xl">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 LG Solution Sdn Bhd. All rights reserved.</p>
+            <p class="mt-2">A subsidiary of HLGS Sdn Bhd.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const generateBtn = document.getElementById('generate-btn');
+            const inquiryInput = document.getElementById('inquiry-input');
+            const draftOutput = document.getElementById('draft-output');
+            const loadingSpinner = document.getElementById('loading-spinner');
+            const copyBtn = document.getElementById('copy-btn');
+            
+            // Function to handle the Gemini API call with exponential backoff
+            async function callGeminiApi(prompt) {
+                const maxRetries = 5;
+                let retries = 0;
+                let delay = 1000; // 1 second
+
+                while (retries < maxRetries) {
+                    try {
+                        const payload = {
+                            contents: [{
+                                parts: [{ text: prompt }]
+                            }]
+                        };
+                        const apiKey = "";
+                        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+                        const response = await fetch(apiUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        });
+
+                        if (!response.ok) {
+                            if (response.status === 429) { // Rate limit exceeded
+                                console.log(`Rate limit exceeded. Retrying in ${delay}ms...`);
+                                await new Promise(resolve => setTimeout(resolve, delay));
+                                delay *= 2; // Exponential backoff
+                                retries++;
+                                continue;
+                            }
+                            throw new Error(`HTTP error! status: ${response.status}`);
+                        }
+
+                        const result = await response.json();
+                        if (result.candidates && result.candidates.length > 0 &&
+                            result.candidates[0].content && result.candidates[0].content.parts &&
+                            result.candidates[0].content.parts.length > 0) {
+                            return result.candidates[0].content.parts[0].text;
+                        } else {
+                            throw new Error('Unexpected API response structure or no content.');
+                        }
+                    } catch (error) {
+                        console.error('Failed to fetch from Gemini API:', error);
+                        // No need for a retry loop here if the error is not a 429, just log it.
+                        // The while loop handles the retry logic for 429s.
+                        throw error;
+                    }
+                }
+                throw new Error('Maximum retries exceeded.');
+            }
+
+            generateBtn.addEventListener('click', async () => {
+                const userInquiry = inquiryInput.value.trim();
+                if (userInquiry === "") {
+                    draftOutput.value = "Please describe your inquiry to generate a draft.";
+                    return;
+                }
+
+                // Show loading spinner and hide button/output
+                loadingSpinner.classList.remove('hidden');
+                generateBtn.disabled = true;
+                draftOutput.value = '';
+                copyBtn.classList.add('hidden');
+
+                const prompt = `
+                    You are an AI assistant for Elite Quarters, a company that provides hostel accommodation for foreign workers.
+                    The user has provided a description of their needs. Your task is to draft a professional, concise, and friendly inquiry message in English that they can send to Elite Quarters.
+                    The message should be polite, state their name (using a placeholder), company name (using a placeholder), and clearly outline their requirements.
+                    Do not add an introduction or conclusion, just the body of the message itself.
+
+                    User's needs: ${userInquiry}
+
+                    Draft the inquiry message:
+                `;
+
+                try {
+                    const generatedText = await callGeminiApi(prompt);
+                    // Update the draft output, but clean up the text first
+                    const cleanedText = generatedText.replace(/```/g, '').trim();
+                    draftOutput.value = cleanedText;
+                    copyBtn.classList.remove('hidden'); // Show the copy button
+                } catch (error) {
+                    draftOutput.value = "Sorry, an error occurred while generating the draft. Please try again later.";
+                } finally {
+                    loadingSpinner.classList.add('hidden');
+                    generateBtn.disabled = false;
+                }
+            });
+
+            // Copy to clipboard functionality
+            copyBtn.addEventListener('click', () => {
+                draftOutput.select();
+                document.execCommand('copy');
+                copyBtn.textContent = 'Copied!';
+                setTimeout(() => {
+                    copyBtn.textContent = 'Copy to Clipboard';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
